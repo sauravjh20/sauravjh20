@@ -98,7 +98,7 @@
 ---
 
 # 🏅 Achievements
-- 🥇 **CSUCI Programming Plot-a-thon – First Prize**  
+- 🥇 **MNNIT Programming Contest – First Prize**  
 - 🥇 **Inter-NIT Table Tennis Champion**  
 - 🎮 **PUBG Mobile – Tier A Competitive Player**  
 - 📝 Research  
