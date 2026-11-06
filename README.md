@@ -2,7 +2,7 @@
 <div align="center">
   
   ## Hi, I'm **Kumar Saurav Jha**
-  ### MS in Computer Science | Software Engineer | Cloud & Full-Stack Developer
+  ### MS in Computer Science | Research and Development | Software Engineer | Cloud & Full-Stack Developer
 
   <img src="https://komarev.com/ghpvc/?username=sauravjh20&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 
