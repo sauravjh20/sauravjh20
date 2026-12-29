@@ -223,11 +223,74 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sauravjh20&show_icons=true&theme=transparent&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sauravjh20&show_icons=true&theme=transparent&rank_icon=github&hide_border=true" alt="Kumar Saurav Jha's GitHub Stats" />
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=sauravjh20&theme=transparent" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=sauravjh20&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sauravjh20&layout=compact&theme=transparent" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sauravjh20&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
+
+</div>
+
+---
+
+# 📈 GitHub Contribution Activity
+
+<div align="center">
+
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sauravjh20&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+
+</div>
+
+---
+
+# 🤝 Contact & Collaboration
+
+I'm always interested in connecting with software engineers, researchers, recruiters, and technology enthusiasts to discuss innovative ideas, engineering challenges, research collaborations, and professional opportunities.
+
+- 💼 **Open to Opportunities** – Software Engineer, Java Backend Developer, Full-Stack Developer, Cloud Engineer, and Research & Development roles.
+- 🌎 **Location** – Camarillo, California, United States
+- ✈️ **Relocation** – Open to relocation across the United States.
+- 📧 **Email** – [sauravsdb91@gmail.com](mailto:sauravsdb91@gmail.com)
+- 🔗 **LinkedIn** – [linkedin.com/in/sauravjha20](https://www.linkedin.com/in/sauravjha20)
+- 🌐 **Portfolio** – [sauravjha20.netlify.app](https://sauravjha20.netlify.app)
+- 💻 **GitHub** – [github.com/sauravjh20](https://github.com/sauravjh20)
+- 🚀 **GitHub Pages** – [sauravjh20.github.io](https://sauravjh20.github.io)
+
+<br />
+
+<div align="center">
+
+  <a href="mailto:sauravsdb91@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/sauravjha20">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://sauravjha20.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  </a>
+
+  <a href="https://github.com/sauravjh20">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Always Learning | Building Scalable Systems | Exploring New Technologies
+
+### 🚀 Let's connect, collaborate, and build something meaningful together!
+
+### ⭐ If you find my projects useful, consider giving them a star!
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=sauravjh20&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
