@@ -183,13 +183,39 @@
 
 ---
 
-# 🏅 Achievements
-- 🥇 **MNNIT Programming Contest – First Prize**  
-- 🥇 **Inter-NIT Table Tennis Champion**  
-- 🎮 **PUBG Mobile – Tier A Competitive Player**  
-- 📝 Research  
-  - Java Speech-to-Sign Language Converter  
-  - Optimized Sorting Algorithms in Java  
+# 🏆 Awards & Achievements
+
+- 🥇 **Resident Advisor of the Year (2025–2026) – CSU Channel Islands**
+  - Recognized for outstanding leadership, community engagement, mentorship, and contributions to Housing and Residential Education.
+  - Led a residential community of **approximately 40 residents**, supported student development, and guided student staff through incident resolution and community building.
+
+- 🎓 **Academic Excellence – California State University Channel Islands**
+  - Graduated with a **perfect 4.0/4.0 GPA** in the Master of Science in Computer Science program.
+  - Completed graduate coursework in Artificial Intelligence, Machine Learning, Database Systems, Software Engineering, and Cloud Security.
+
+- 🥇 **MNNIT Programming Contest – First Prize**
+  - Secured **1st place** in the programming competition at Motilal Nehru National Institute of Technology Allahabad, demonstrating algorithmic problem-solving and competitive programming skills.
+
+- 🤝 **Technical Mentorship & Student Development**
+  - Mentored **40–50 undergraduate students** at MNNIT Allahabad in Data Structures, Algorithms, problem-solving, and technical interview preparation.
+  - Simplified complex algorithms through step-by-step visualizations, dry runs, and practical coding examples.
+
+- 🧠 **Artificial Intelligence & Algorithm Optimization**
+  - Achieved a **5.2× speedup** in adversarial search by combining Alpha-Beta Pruning with heuristic move ordering.
+  - Reduced median search node expansions by **91.7%** while maintaining **100% agreement across 120 Minimax decisions** in benchmark testing.
+
+- 🏓 **Inter-NIT Table Tennis Champion**
+  - Won the **Inter-NIT Table Tennis Championship**, demonstrating competitive excellence, discipline, strategic thinking, and teamwork.
+
+- 🎮 **PUBG Mobile – Tier A Competitive Player**
+  - Competed at the **Tier A level** in competitive esports, developing strategic decision-making, team coordination, adaptability, and performance under pressure.
+
+- 📝 **Research & Development**
+  - **Java Speech-to-Sign Language Converter** – Developed an accessibility-focused application integrating speech recognition with sign language video mapping.
+  - **Optimized Sorting Algorithms in Java** – Explored parallel implementations of Merge Sort and Quick Sort using Java concurrency techniques.
+  - **[Restricted Airspace Defense Using Adversarial Search](https://github.com/sauravjh20/Restricted_Airspace_Security_defence)** – Conducted comparative analysis of Minimax, Alpha-Beta Pruning, and Expectimax through **960 simulations across 3 intruder strategies**.
+
+---
 
 ---
 
