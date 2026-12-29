@@ -223,13 +223,15 @@
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sauravjh20&show_icons=true&theme=transparent&rank_icon=github&hide_border=true" alt="Kumar Saurav Jha's GitHub Stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=sauravjh20&show_icons=true&theme=transparent&rank_icon=github&hide_border=true" alt="Kumar Saurav Jha's GitHub Stats" />
 
   <img height="170" src="https://streak-stats.demolab.com/?user=sauravjh20&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sauravjh20&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sauravjh20&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
 
 </div>
+
+---
 
 ---
 
