@@ -121,6 +121,66 @@
 
 ---
 
+# 🚀 Technical Projects
+
+### [AI-Powered Healthcare & Doctor Appointment Booking Platform](https://github.com/sauravjh20/Doctor_Appointment_Booking_System_With_AI-Assistant)
+**React | Node.js | Express.js | MongoDB | GPT-4o mini | Razorpay | JWT**
+
+- Designed and developed a **full-stack healthcare platform** integrating doctor discovery, appointment scheduling, online payments, and AI-powered symptom assessment.
+- Developed **10+ RESTful API endpoints** supporting authentication, appointment management, payment processing, and AI-assisted symptom triage.
+- Implemented **Role-Based Access Control (RBAC)** and JWT authentication across **3 distinct user roles** — Patients, Doctors, and Administrators.
+- Integrated **OpenAI GPT-4o mini** with rule-based validation to provide structured, non-diagnostic symptom guidance across **3 urgency levels** — Routine, Urgent, and Emergency.
+- Implemented emergency symptom detection and AI output validation to flag potentially critical symptoms before appointment booking.
+- Integrated **Razorpay payment processing** with server-side transaction verification before updating appointment records in MongoDB.
+- Developed dedicated dashboards for patients, doctors, and administrators to manage appointments, availability, and healthcare operations.
+- Integrated **Cloudinary** for centralized image storage and retrieval of doctor profiles.
+
+🔗 [GitHub Repository](https://github.com/sauravjh20/Doctor_Appointment_Booking_System_With_AI-Assistant) | [System Architecture](https://github.com/sauravjh20/Doctor_Appointment_Booking_System_With_AI-Assistant/blob/main/SystemArchitecture.png) | [Data Flow Diagram](https://github.com/sauravjh20/Doctor_Appointment_Booking_System_With_AI-Assistant/blob/main/DataFlowDiagram.jpg)
+
+---
+
+### [Restricted Airspace Defense Using Adversarial Search](https://github.com/sauravjh20/Restricted_Airspace_Security_defence)
+**Python | Artificial Intelligence | Minimax | Alpha-Beta Pruning | Expectimax | Heuristic Optimization**
+
+- Designed and implemented a **two-agent adversarial AI simulation** modeling interactions between a defending agent and an intruder approaching restricted airspace.
+- Implemented and compared **3 adversarial search algorithms** — Minimax, Alpha-Beta Pruning, and Expectimax — to evaluate decision-making under adversarial behavior and uncertainty.
+- Achieved a **5.2× speedup** in a follow-up benchmark by combining Alpha-Beta Pruning with heuristic move ordering, reducing median decision time from **29.50 ms to 5.64 ms** at search depth 6.
+- Reduced median search node expansions by **91.7%**, from **11,792 to 976 nodes**, by eliminating branches that could not influence the final decision.
+- Preserved **100% decision agreement with Minimax**, matching all **120 baseline decisions** across 40 scenarios and 3 search depths.
+- Conducted **960 simulations across 3 intruder strategies** to evaluate defensive behavior under different adversarial conditions.
+- Designed heuristic evaluation functions incorporating agent distance, interception opportunities, and proximity to restricted zones.
+- Analyzed execution logs, computational overhead, and search depth to identify performance trade-offs between search strategies.
+
+#### 📊 Performance Benchmark
+
+| Algorithm | Median Decision Time | Median Nodes Expanded |
+|---|---:|---:|
+| Minimax | 29.50 ms | 11,792 |
+| Alpha-Beta Pruning | 7.71 ms | 2,075 |
+| Alpha-Beta with Move Ordering | **5.64 ms** | **976** |
+
+> **Key Results:** 5.2× faster decision-making and 91.7% fewer node expansions at depth 6, with 100% agreement across all 120 baseline decisions.
+
+🔗 [GitHub Repository](https://github.com/sauravjh20/Restricted_Airspace_Security_defence) | [Minimax Implementation](https://github.com/sauravjh20/Restricted_Airspace_Security_defence/blob/main/minimax_search.py) | [Alpha-Beta Implementation](https://github.com/sauravjh20/Restricted_Airspace_Security_defence/blob/main/alpha_beta_search.py)
+
+---
+
+### [Blood Bank Management & Inventory Automation System](https://github.com/sauravjh20/BloodBank_managementSystem_databaseProject)
+**PHP | MySQL | SQL | Database Design | Stored Procedures | Triggers | Views**
+
+- Designed and developed a **database-driven blood bank management system** supporting donor registration, recipient management, blood inventory, and transaction history.
+- Implemented **3 automated MySQL triggers** to validate donation quantities, update donor records, and synchronize blood inventory.
+- Automated **2 database record updates from a single donation entry**, updating both the donor's last donation date and the corresponding blood group inventory.
+- Implemented database-level validation to reject invalid donation quantities before insertion, improving data integrity and consistency.
+- Developed **SQL stored procedures and views** to support reusable database operations and structured reporting.
+- Built automated inventory tracking to reflect stock changes following donations and transfusions.
+- Implemented searchable donor and recipient records using **3 lookup methods** — ID, phone number, and name.
+- Maintained historical donation and transfusion records to support transaction tracking, reporting, and auditing.
+
+🔗 [GitHub Repository](https://github.com/sauravjh20/BloodBank_managementSystem_databaseProject) | [Database Schema](https://github.com/sauravjh20/BloodBank_managementSystem_databaseProject/blob/main/blood_bank.sql) | [SQL Triggers](https://github.com/sauravjh20/BloodBank_managementSystem_databaseProject/blob/main/Triggers.sql) | [SQL Views](https://github.com/sauravjh20/BloodBank_managementSystem_databaseProject/blob/main/Views.sql)
+
+---
+
 ---
 
 # 🏅 Achievements
