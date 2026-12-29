@@ -233,14 +233,6 @@
 
 ---
 
-# 📈 GitHub Contribution Activity
-
-<div align="center">
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sauravjh20&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
-
-</div>
-
 ---
 
 # 🤝 Contact & Collaboration
@@ -286,8 +278,6 @@ I'm always interested in connecting with software engineers, researchers, recrui
 
 ### 🚀 Let's connect, collaborate, and build something meaningful together!
 
-### ⭐ If you find my projects useful, consider giving them a star!
-
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=sauravjh20&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
@@ -305,7 +295,5 @@ I'm always interested in connecting with software engineers, researchers, recrui
 ---
 
 <div align="center">
-  
-### ⭐ If you like this README, consider giving a star to my repositories!
 
 </div>
