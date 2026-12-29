@@ -34,7 +34,6 @@
 
   <br /><br />
 </div>
----
 
 ## About Me
 
