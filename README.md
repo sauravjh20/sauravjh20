@@ -1,20 +1,71 @@
-<!-- Profile Header -->
+<!-- Profile Header & Contact -->
 <div align="center">
-  
-  ## Hi, I'm **Kumar Saurav Jha**
-  ### | Research and Development | Software Engineer | Cloud & Full-Stack Developer
 
-  <img src="https://komarev.com/ghpvc/?username=sauravjh20&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <h1>👋 Hi, I'm Kumar Saurav Jha</h1>
+
+  <h3>Software Engineer | Research &amp; Development | Cloud &amp; Full-Stack Developer</h3>
+
+  <p>
+    🎓 <strong>M.S. in Computer Science</strong> | California State University Channel Islands | <strong>GPA 4.0/4.0</strong>
+  </p>
+
+  <p>
+    💻 <strong>Java | Spring Boot | Microservices | Angular | React | AWS | Distributed Systems | AI</strong>
+  </p>
+
+  <p>
+    📍 Camarillo, California, United States &nbsp; | &nbsp; ✈️ Open to Relocation Across the United States
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=sauravjh20&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 
   <br /><br />
 
-  <a href="mailto:sauravsdb91@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/sauravjha20" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://sauravjha20.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://sauravjh20.github.io" target="_blank"><img src="https://img.shields.io/badge/GitHub%20Page-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="mailto:sauravsdb91@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/sauravjha20">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://sauravjha20.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/sauravjh20">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://sauravjh20.github.io">
+    <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+  </a>
+
+  <br /><br />
+
+  <h2>🤝 Contact &amp; Collaboration</h2>
+
+  <p>
+    I'm always interested in connecting with software engineers, researchers, recruiters, and technology enthusiasts to discuss engineering challenges, innovative technologies, research collaborations, and professional opportunities.
+  </p>
+
+  <h3>💼 Open to Opportunities</h3>
+
+  <p>
+    <strong>Software Engineer | Java Backend Developer | Full-Stack Developer | Cloud Engineer | Research &amp; Development</strong>
+  </p>
+
+  <p>
+    📧 <a href="mailto:sauravsdb91@gmail.com"><strong>sauravsdb91@gmail.com</strong></a>
+    &nbsp; | &nbsp;
+    🔗 <a href="https://www.linkedin.com/in/sauravjha20"><strong>LinkedIn</strong></a>
+    &nbsp; | &nbsp;
+    🌐 <a href="https://sauravjha20.netlify.app"><strong>Personal Portfolio</strong></a>
+  </p>
+
+  <br />
+
+  <h3>💡 Always Learning | Building Scalable Systems | Exploring New Technologies</h3>
+
+  <h3>🚀 Let's connect, collaborate, and build something meaningful together!</h3>
 
 </div>
-
 ---
 
 ## About Me
