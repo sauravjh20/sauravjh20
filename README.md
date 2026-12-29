@@ -79,26 +79,47 @@
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-2684FF?style=for-the-badge&logo=bitbucket&logoColor=white)
 
 ---
+# Experience
 
-#  Experience
+### Associate Software Engineer – PeopleStrong
+**PeopleStrong Technologies Private Limited | June 2019 – June 2022**
 
-###  Resident Advisor – CSU Channel Islands  
-**2025 – Present**  
-- Mentoring students, building inclusive communities, resolving issues.
+- Migrated legacy components of [**PeopleStrong Recruit**](https://www.youtube.com/watch?v=Juz_7lmBxY0) to **Java 17, Spring Boot, Angular, and MySQL**, contributing to a recruitment platform serving **100+ organizations** and processing **1M+ candidates annually**, as reported by PeopleStrong in 2019.
+- Designed and developed **RESTful APIs, microservices, and distributed backend services** supporting enterprise recruitment and onboarding workflows.
+- Built automated **ID card and bank account validation APIs**, enabling recruiters to identify invalid candidate information directly within the onboarding workflow.
+- Diagnosed production verification delays through application logs, API response times, and database activity. Implemented connection and response timeouts with **3 distinct verification outcomes**, helping recruiters distinguish invalid candidate information from third-party service outages.
+- Developed responsive frontend components using **Angular and React**, integrating them with secure backend services.
+- Implemented authentication, authorization, and **Role-Based Access Control (RBAC)** to protect sensitive candidate information.
+- Optimized **MySQL and PostgreSQL** queries supporting enterprise recruitment workflows.
+- Automated unit, integration, and regression testing using **JUnit and Mockito**, conducted code reviews, and followed secure coding practices.
+- Implemented **CI/CD pipelines using Jenkins and Git**, automating application builds, testing, and deployment processes.
+- Deployed and maintained containerized applications using **AWS, Docker, and Kubernetes** across development, testing, integration, and production environments.
+- Collaborated with product managers, QA engineers, designers, and engineering teams in an **Agile environment** to deliver production-ready features.
+- Troubleshot production incidents, resolved application defects, and contributed to architectural discussions on scalability, reliability, and system performance.
 
-###  IT Student Assistant – Esports Lounge (CSUCI)  
-- Hardware/software troubleshooting, system maintenance, authentication fixes.
+### Aviation Protection Officer – Perth Airport
+**ISS Facility Services | June 2023 – December 2024**
 
-###  Aviation Protection Officer – Perth Airport  
-**2023 – 2024**  
-- Security screening, risk assessment, anomaly detection.
+- Conducted security screenings, enforced access controls, and escalated potential threats in accordance with aviation security protocols.
+- Identified security anomalies, assessed operational risks, and coordinated incident response in a high-pressure airport environment.
 
-###  Associate Software Engineer – PeopleStrong  
-**2019 – 2022**  
-- Developed scalable microservices using **Java, Spring Boot, MySQL**  
-- Built UI modules in **Angular**  
-- Deployed on **AWS**, used **Docker, Kubernetes**, CI/CD with Jenkins  
-- Improved performance, implemented secure REST APIs
+### IT Services Student Assistant – Esports Lounge (CSUCI)
+**Information Technology Services | January 2025 – December 2026**
+
+- Managed and maintained **15 high-performance gaming PCs**, supporting competitive gaming, recreational activities, and daily lounge operations.
+- Diagnosed and resolved hardware, software, network connectivity, authentication, and system performance issues.
+- Maintained gaming applications and system configurations to ensure reliable workstation availability.
+- Documented technical issues, troubleshooting procedures, and resolutions to support consistent IT service delivery.
+
+### Resident Advisor & Lead Student Assistant – CSU Channel Islands
+**Housing and Residential Education | May 2025 – December 2026**
+
+- 🏆 Awarded **Resident Advisor of the Year (2025–2026)** for outstanding leadership, community engagement, and student support.
+- Led a residential community of approximately **40 residents**, providing mentorship, resolving conflicts, and fostering an inclusive living environment.
+- Guided student staff through incident response, conflict resolution, and emergency escalations.
+- Coordinated with university staff to address residential concerns, enforce housing policies, and maintain community safety.
+
+---
 
 ---
 
