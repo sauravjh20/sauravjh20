@@ -19,12 +19,17 @@
 
 ## About Me
 
--  MS in Computer Science @ **California State University Channel Islands**
--  Former **Associate Software Engineer** @ PeopleStrong  
--  Cloud + Full-Stack developer with strong backend expertise  
--  Experienced in Java, Spring Boot, Angular, AWS, Docker, Kubernetes  
--  Passionate about Software Engineering, Cloud Architecture and scalable systems, security, and AI-powered applications  
-
+- 🎓 M.S. in Computer Science from **California State University Channel Islands** | **GPA: 4.0/4.0**
+- 🎓 B.Tech. in Electronics and Communication Engineering from **MNNIT Allahabad**
+- 💼 Former **Associate Software Engineer at PeopleStrong** with 3 years of enterprise software development experience.
+- 🚀 Contributed to [**PeopleStrong Recruit**](https://www.youtube.com/watch?v=Juz_7lmBxY0), a recruitment platform serving **100+ organizations** and processing **1M+ candidates annually**.
+- 💻 Full-Stack Software Engineer specializing in **Java 17, Spring Boot, Microservices, REST APIs, Angular, and React**.
+- ☁️ Experienced in cloud infrastructure and CI/CD using **AWS, Docker, Kubernetes, and Jenkins**.
+- 🤖 Built AI-powered applications and optimized search algorithms, achieving a **5.2× speedup** and **91.7% fewer node expansions** in a Python simulation benchmark.
+- 🏆 **Resident Advisor of the Year (2025–2026)** at CSU Channel Islands, leading a community of approximately **40 residents**.
+- 🔬 Passionate about distributed systems, cloud architecture, application security, artificial intelligence, and research and development.
+- 📍 Based in **Camarillo, California** | Open to relocation across the United States.
+- 🤝 Open to **Software Engineer, Java Backend, Full-Stack, and Cloud Engineering opportunities**.
 ---
 
 #  Tech Stack
