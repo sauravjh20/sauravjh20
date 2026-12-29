@@ -61,7 +61,6 @@
   <h3>🚀 Let's connect, collaborate, and build something meaningful together!</h3>
 
 </div>
----
 
 ## About Me
 
