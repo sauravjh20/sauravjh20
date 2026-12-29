@@ -33,34 +33,8 @@
   </a>
 
   <br /><br />
-
-  <h2>🤝 Contact &amp; Collaboration</h2>
-
-  <p>
-    I'm always interested in connecting with software engineers, researchers, recruiters, and technology enthusiasts to discuss engineering challenges, innovative technologies, research collaborations, and professional opportunities.
-  </p>
-
-  <h3>💼 Open to Opportunities</h3>
-
-  <p>
-    <strong>Software Engineer | Java Backend Developer | Full-Stack Developer | Cloud Engineer | Research &amp; Development</strong>
-  </p>
-
-  <p>
-    📧 <a href="mailto:sauravsdb91@gmail.com"><strong>sauravsdb91@gmail.com</strong></a>
-    &nbsp; | &nbsp;
-    🔗 <a href="https://www.linkedin.com/in/sauravjha20"><strong>LinkedIn</strong></a>
-    &nbsp; | &nbsp;
-    🌐 <a href="https://sauravjha20.netlify.app"><strong>Personal Portfolio</strong></a>
-  </p>
-
-  <br />
-
-  <h3>💡 Always Learning | Building Scalable Systems | Exploring New Technologies</h3>
-
-  <h3>🚀 Let's connect, collaborate, and build something meaningful together!</h3>
-
 </div>
+---
 
 ## About Me
 
